@@ -41,3 +41,19 @@
   - [average_monthly_salary.csv](https://raw.githubusercontent.com/SeSAC-FlexAI/buy-or-bye/main/average_monthly_salary.csv)
 - 출처
   - [한국여성정책연구원](https://gsis.kwdi.re.kr/statHtml/statHtml.do?orgId=338&tblId=DT_1TD1171)
+
+
+## average_monthly_consumption.csv
+
+| 연령대  | 1인가구 평균 소비 | 2인가구 이상 평균 소비 |
+| --- | ------ | ------ |
+| 20대 | 1700000 | 2800000 |
+| 30대 | 2300000 | 3600000 |
+| 40대 | 2700000  | 4200000 |
+| 50대 | 2600000 | 4100000 |
+| 60대 이상 | 2000000 | 3300000 |
+
+- 다운로드
+  - [average_monthly_consumption.csv](https://raw.githubusercontent.com/SeSAC-FlexAI/buy-or-bye/main/average_monthly_consumption.csv)
+- 출처
+  - 통계청 가계동향조사 (2024)
