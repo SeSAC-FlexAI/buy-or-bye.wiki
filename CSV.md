@@ -1,4 +1,9 @@
 ## average_monthly_salary.csv
+- 평균 월급 데이터입니다. 대시보드에서 비교할 때 사용하시면 됩니다.
+- 다운로드
+  - [average_monthly_salary.csv](https://raw.githubusercontent.com/SeSAC-FlexAI/buy-or-bye/main/average_monthly_salary.csv)
+- 출처
+  - [한국여성정책연구원](https://gsis.kwdi.re.kr/statHtml/statHtml.do?orgId=338&tblId=DT_1TD1171)
 
 | 성별  | 사업체규모별 | 연령별    | 2024      |
 | --- | ------ | ------ | --------- |
@@ -37,13 +42,14 @@
 | 남자  | 계      | 55~59세 | 5810000   |
 | 남자  | 계      | 60세이상  | 4023000   |
 
-- 다운로드
-  - [average_monthly_salary.csv](https://raw.githubusercontent.com/SeSAC-FlexAI/buy-or-bye/main/average_monthly_salary.csv)
-- 출처
-  - [한국여성정책연구원](https://gsis.kwdi.re.kr/statHtml/statHtml.do?orgId=338&tblId=DT_1TD1171)
 
 
 ## average_monthly_consumption.csv
+- 평균 월수입 데이터입니다. 대시보드에서 비교할 때 사용하시면 됩니다.
+- 다운로드
+  - [average_monthly_consumption.csv](https://raw.githubusercontent.com/SeSAC-FlexAI/buy-or-bye/main/average_monthly_consumption.csv)
+- 출처
+  - 통계청 가계동향조사 (2024)
 
 | 연령대  | 1인가구 평균 소비 | 2인가구 이상 평균 소비 |
 | --- | ------ | ------ |
@@ -53,7 +59,3 @@
 | 50대 | 2600000 | 4100000 |
 | 60대 이상 | 2000000 | 3300000 |
 
-- 다운로드
-  - [average_monthly_consumption.csv](https://raw.githubusercontent.com/SeSAC-FlexAI/buy-or-bye/main/average_monthly_consumption.csv)
-- 출처
-  - 통계청 가계동향조사 (2024)
