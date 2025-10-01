@@ -1,5 +1,6 @@
 ## average_monthly_salary.csv
 - 원본: 근로자의_평균임금_성_사업체규모_연령별__20251001110610.csv
+[다운로드](https://raw.githubusercontent.com/SeSAC-FlexAI/buy-orr-bye/main/average_monthly_salary.csv)
 
 | 성별  | 사업체규모별 | 연령별    | 2024      |
 | --- | ------ | ------ | --------- |
