@@ -45,7 +45,7 @@
 
 
 ## average_monthly_consumption.csv
-- 평균 월수입 데이터입니다. 대시보드에서 비교할 때 사용하시면 됩니다.
+- 평균 월지출 데이터입니다. 대시보드에서 비교할 때 사용하시면 됩니다.
 - 다운로드
   - [average_monthly_consumption.csv](https://raw.githubusercontent.com/SeSAC-FlexAI/buy-or-bye/main/average_monthly_consumption.csv)
 - 출처
