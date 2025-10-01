@@ -37,6 +37,7 @@
 | 남자  | 계      | 55~59세 | 5810000   |
 | 남자  | 계      | 60세이상  | 4023000   |
 
-| 다운로드  | 출처 |
-| --- | ------ |
-| [average_monthly_salary.csv](https://raw.githubusercontent.com/SeSAC-FlexAI/buy-or-bye/main/average_monthly_salary.csv)  | [한국여성정책연구원](https://gsis.kwdi.re.kr/statHtml/statHtml.do?orgId=338&tblId=DT_1TD1171) |
+- 다운로드
+  - [average_monthly_salary.csv](https://raw.githubusercontent.com/SeSAC-FlexAI/buy-or-bye/main/average_monthly_salary.csv)
+- 출처
+  - [한국여성정책연구원](https://gsis.kwdi.re.kr/statHtml/statHtml.do?orgId=338&tblId=DT_1TD1171)
