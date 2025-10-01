@@ -1,7 +1,4 @@
 ## average_monthly_salary.csv
-[다운로드](https://raw.githubusercontent.com/SeSAC-FlexAI/buy-or-bye/main/average_monthly_salary.csv)
-- 출처: [한국여성정책연구원](https://gsis.kwdi.re.kr/statHtml/statHtml.do?orgId=338&tblId=DT_1TD1171)
-
 
 | 성별  | 사업체규모별 | 연령별    | 2024      |
 | --- | ------ | ------ | --------- |
@@ -39,3 +36,7 @@
 | 남자  | 계      | 50~54세 | 6270000   |
 | 남자  | 계      | 55~59세 | 5810000   |
 | 남자  | 계      | 60세이상  | 4023000   |
+
+| 다운로드  | 출처 |
+| --- | ------ |
+| [average_monthly_salary.csv](https://raw.githubusercontent.com/SeSAC-FlexAI/buy-or-bye/main/average_monthly_salary.csv)  | [한국여성정책연구원](https://gsis.kwdi.re.kr/statHtml/statHtml.do?orgId=338&tblId=DT_1TD1171) |
