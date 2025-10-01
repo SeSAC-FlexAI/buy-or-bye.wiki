@@ -11,5 +11,7 @@
 
 ## 오류 접수
 
+순번 | 서비스명 | API일련번호 | API명(영문) | API명(한글) | API 설명 | Resource URI | HTTP Method | 비고 | 사용여부
+-- | -- | -- | -- | -- | -- | -- | -- | -- | --
 6 | ERROR | IF-ERROR-001 | IF-ERR-POST | 오류접수 | 사용자 오류 내용 등록 | /api/error-report | POST |   | Y
 7 | ERROR | IF-ERROR-002 | IF-ERR-GET | 접수내역 | 사용자 오류내용 조회 | /api/error-report/{user_id} | GET |   | Y
