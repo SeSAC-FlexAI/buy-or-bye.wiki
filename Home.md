@@ -99,56 +99,6 @@ pip install -r requirements.txt
 ```
 
 
-## 프론트 엔드 실행 방법
-- .env 팀즈or노션에서 받아서 프로젝트 폴더에 넣기
-- 클론 후 cmd에서 환경 설정:
-
-```
-npm create vite@latest
-```
-
-```
-◇  Project name:
-│  vite-project
-│
-◇  Target directory "vite-project" is not empty. Please choose how to proceed:
-│  Remove existing files and continue
-│
-◇  Select a framework:
-│  React
-│
-◇  Select a variant:
-│  JavaScript
-│
-◇  Use rolldown-vite (Experimental)?:
-│  No
-│
-◇  Install with npm and start now?
-│  No
-```
-
-```
-npm install -D tailwindcss postcss autoprefixer openai express cors dotenv react-icons chartjs-plugin-datalabels papaparse
-```
-
-```
-npm run dev
-```
-
-### 챗봇 테스트하려면 새로운 cmd에 명령어 입력
-```
-node server.cjs
-```
-### 경로 확인
-- App.jsx 코드 확인
-- /quiz
-- /analysis
-- /dashboard
-- /ledger
-- /mypage
-- /asset
-- 등등의 페이지가 있습니다.
-
 ## 깃 pull시 충돌이 날때
 - 일단 지금까지 컴퓨터에서 작업한 내용 저장(커밋)
 ```
