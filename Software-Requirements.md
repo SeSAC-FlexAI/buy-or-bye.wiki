@@ -1,6 +1,8 @@
 ## Collaboration Requirements
 
-[![My Skills](https://skillicons.dev/icons?i=aws,gcp,azure,react,vue,flutter)](https://skillicons.dev)
+<img height="64" src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/notion.svg" />
+<img width="48" height="48" src="https://docs.microsoft.com/ko-kr/media/logos/logo_MSTeams.svg" alt="microsoft-teams"/>
 
-<img width="48" height="48" src="https://docs.microsoft.com/ko-kr/media/logos/logo_MSTeams.svg" alt="microsoft-teams" style="background-color: white; border-radius: 12px;">
-     
+[![My Skills](https://skillicons.dev/icons?i=notion)](https://skillicons.dev)
+
+
