@@ -4,6 +4,12 @@
 | [flexai_logo.png](https://raw.githubusercontent.com/SeSAC-FlexAI/buy-or-bye/main/img/flexai_logo.png) |
 | 유연하고 참신한 아이디어를 바탕으로 AI 서비스를 제공 |
 
+## UI Color
+| Primary | Secondary | Background |
+|:---:|:---:|:---:|
+| ![primary](https://github.com/SeSAC-FlexAI/buy-or-bye/raw/main/img/primary.svg) | ![secondary](https://github.com/SeSAC-FlexAI/buy-or-bye/raw/main/img/secondary.svg) | ![background](https://github.com/SeSAC-FlexAI/buy-or-bye/raw/main/img/background.svg) |
+| ```704A2D``` | ```D9D9D9``` | ```F2F2EE``` |
+
 ## BUY OR BYE Logo/Icon
 | ![로고_기본](https://github.com/SeSAC-FlexAI/buy-or-bye/raw/main/img/logo_default.png) | ![로고_응용](https://github.com/SeSAC-FlexAI/buy-or-bye/raw/main/img/logo_application.png) | ![로고_응용_2](https://github.com/SeSAC-FlexAI/buy-or-bye/raw/main/img/logo_application_2.png) |
 |:---:|:---:|:---:|
