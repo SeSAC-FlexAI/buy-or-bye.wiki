@@ -1,3 +1,12 @@
+## FE
+https://buyorbye.co.kr
+
+## BE
+https://buy-or-bye-backend.onrender.com
+
+
+
+
 ## 우리의 사용 기술
 - javascript 기반 React: 프론트
 - ngrok: 로컬 서버 공개 서버로 만들어서 모바일 반응형 테스트
