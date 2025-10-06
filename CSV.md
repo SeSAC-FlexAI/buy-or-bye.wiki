@@ -1,3 +1,8 @@
+- https://openfinance.seoul.go.kr/openapiuses 서울시 정책 openapi (세입운용, 세출운용, 일자별 지출금액, 일별 지출금액... 이라서 막 유용할거 같지는 않은데 혹시 몰라서)             
+- https://www.seoul.go.kr/policy/category.do?id=2&lan=KO (서울 모든 청년정책, 재무관련은 서울 영테크, 청년수당, 희망두배통장, 주거지원 정도)
+- https://youth.seoul.go.kr/yrSchdlMng/yrList.do?key=2309110007#none 여기에 있는 캘린더 값을 가져오는거도 나쁘지 않을지도..?
+
+
 ## average_monthly_salary.csv
 - 평균 월급 데이터입니다. 대시보드에서 비교할 때 사용하시면 됩니다.
 - 다운로드
