@@ -1,5 +1,5 @@
 ## FE
-https://buyorbye.co.kr
+https://buyorbye.co.kr, https://buyorbye.netlify.app (테스트)
 
 ## BE
 https://buy-or-bye-backend.onrender.com
