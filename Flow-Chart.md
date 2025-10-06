@@ -1,7 +1,7 @@
 ```mermaid
 ---
 config:
-  theme: mc
+  theme: neutral
   look: classic
 ---
 flowchart TD
