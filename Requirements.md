@@ -81,7 +81,7 @@
 || **Render** | **Netlify** |
 | **계정 필요** | O | O |
 | **설치 필요** | X | X |
-| **관리자** | <kbd>kbs-kbs</kbd> | <kbd>kbs-kbs</kbd>, <kbd>kbs-kbs</kbd> |
+| **관리자** | <kbd>kbs-kbs</kbd> | <kbd>dobbyjj</kbd>, <kbd>kbs-kbs</kbd> |
 
 <br>
 
