@@ -67,9 +67,9 @@
 
 ## UI
 
-|| <img height="48" src="https://cdn.sanity.io/images/34ent8ly/production/ec37a3660704e1fa2b4246c9a01ab34e145194ad-824x824.png" /> |  <img height="48" src="https://logo.svgcdn.com/l/figma.svg" /> |
+|| <img height="48" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmBPfIKmbubLHm0ZZp0N6cn3qnP4yhdj2plj2fFJNniJyCYkddR9_64_r0qGS7imZy0AI&usqp=CAU" /> |  <img height="48" src="https://logo.svgcdn.com/l/figma.svg" /> |
 |---|:---:|:---:|
-|| **Render** | **Figma** |
+|| **Google AI Studio** | **Figma** |
 | **계정 필요** | O | O |
 | **설치 필요** | X | X |
 
