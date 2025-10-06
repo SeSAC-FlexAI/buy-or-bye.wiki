@@ -18,11 +18,23 @@
 
 <br>
 
+## 빌드
+
+|| <img height="48" src="https://logo.svgcdn.com/d/vitejs-original.svg" /> |
+|---|:---:|
+|| **Vite** |
+| **계정 필요** | X |
+| **설치 필요** | O |
+
+<br>
+
 ## 라이브러리
 
-<img height="48" src="https://logo.svgcdn.com/l/netlify-icon.svg" />
-<img height="48" src="https://logo.svgcdn.com/l/postman-icon.svg" />
-<img height="48" src="https://sqlitebrowser.org/images/sqlitebrowser.svg" />
+|| <img height="48" src="https://docs.microsoft.com/ko-kr/media/logos/logo_MSTeams.svg" /> | <img height="48" src="https://logo.svgcdn.com/d/notion-original.svg" /> | <img height="48" src="https://logo.svgcdn.com/d/git-original.svg" /> | <img height="48" src="https://skillicons.dev/icons?i=github" /> |
+|---|:---:|:---:|:---:|:---:|
+|| **Microsoft Teams** | **Notion** | **Git** | **GitHub** |
+| **계정 필요** | O | O | X | O |
+| **설치 필요** | O | X | O | X |
 
 <br>
 
@@ -30,16 +42,16 @@
 
 || <img height="48" src="https://play-lh.googleusercontent.com/ot5pVBGxYHIiNJr13pRuHo_4wBc7qtBWNBa0UMVtMkqFaqtMic3hvRzI0PZmLTb4NfU" /> |  <img height="48" src="https://cdn.brandfetch.io/idR3duQxYl/w/400/h/400/theme/dark/icon.jpeg?c=1bxid64Mup7aczewSAYMX&t=1749527355219" /> |
 |---|:---:|:---:|
-|| **Kakao Developers** | **Netlify** |
+|| **Kakao Developers** | **OpenAI** |
 | **계정 필요** | O | O |
 
 <br>
 
 ## 테스트
 
-|| <img height="48" src="https://cdn.prod.website-files.com/6640cd28f51f13175e577c05/6650569ab0a2be1e834a5e86_94adae15-b8bb-50cf-92e8-2307ac1b267f.svg" /> | <img height="48" src="https://logo.svgcdn.com/l/postman-icon.svg" /> | <img height="48" src="https://sqlitebrowser.org/images/sqlitebrowser.svg" /> |
+|| <img height="48" src="https://logo.svgcdn.com/l/postman-icon.svg" /> | <img height="48" src="https://cdn.prod.website-files.com/6640cd28f51f13175e577c05/6650569ab0a2be1e834a5e86_94adae15-b8bb-50cf-92e8-2307ac1b267f.svg" /> | <img height="48" src="https://sqlitebrowser.org/images/sqlitebrowser.svg" /> |
 |---|:---:|:---:|:---:|
-|| **Ngrok** | **Postman** | **DB Browser for SQLite** |
+|| **Postman** | **Ngrok** | **DB Browser for SQLite** |
 | **계정 필요** | O | O | X |
 | **설치 필요** | O | O | O |
 
