@@ -8,7 +8,17 @@
 
 <br>
 
-## 런타임
+## 백엔드 런타임
+
+|| <img height="48" src="https://logo.svgcdn.com/l/python.svg" /> |
+|---|:---:|
+|| **CPython** |
+| **계정 필요** | X |
+| **설치 필요** | O |
+
+<br>
+
+## 프론트엔드 런타임
 
 || <img height="48" src="https://skillicons.dev/icons?i=nodejs&theme=light" /> |
 |---|:---:|
@@ -28,9 +38,17 @@
 
 <br>
 
+## 백엔드 라이브러리
+
+|| <img height="48" src="https://logo.svgcdn.com/d/fastapi-original.svg" /> | <img height="48" src="https://uvicorn.dev/uvicorn.png" /> | <img height="48" src="https://buildwithlayer.gallerycdn.vsassets.io/extensions/buildwithlayer/sqlalchemy-integration-expert-jyszg/0.0.13/1740523961608/Microsoft.VisualStudio.Services.Icons.Default" /> | <img height="48" src="https://avatars.githubusercontent.com/u/110818415?v=4" /> |
+|---|:---:|:---:|:---:|:---:|
+|| **FastAPI** | **Uvicorn** | **SQLAlchemy** | **Pydantic** |
+
+<br>
+
 ## 웹 프론트엔드 라이브러리
 
-|| <img height="48" src="https://logo.svgcdn.com/d/react-original.svg" /> | <img height="48" src="https://logo.svgcdn.com/d/postcss-original.svg" /> | P | <img height="48" src="https://logo.svgcdn.com/d/tailwindcss-original.svg" /> |
+|| <img height="48" src="https://logo.svgcdn.com/d/react-original.svg" /> | <img height="48" src="https://logo.svgcdn.com/d/postcss-original.svg" /> | <img height="48" src="https://pbs.twimg.com/profile_images/666453921431359489/kZ-KoiNV_400x400.png" /> | <img height="48" src="https://logo.svgcdn.com/d/tailwindcss-original.svg" /> |
 |---|:---:|:---:|:---:|:---:|
 || **React** | **PostCSS** | **Papa Parse** | **Tailwind CSS** |
 
