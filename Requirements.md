@@ -28,13 +28,11 @@
 
 <br>
 
-## 라이브러리
+## 웹 프론트엔드 라이브러리
 
-|| <img height="48" src="https://docs.microsoft.com/ko-kr/media/logos/logo_MSTeams.svg" /> | <img height="48" src="https://logo.svgcdn.com/d/notion-original.svg" /> | <img height="48" src="https://logo.svgcdn.com/d/git-original.svg" /> | <img height="48" src="https://skillicons.dev/icons?i=github" /> |
+|| <img height="48" src="https://logo.svgcdn.com/d/react-original.svg" /> | <img height="48" src="https://logo.svgcdn.com/d/postcss-original.svg" /> | P | <img height="48" src="https://logo.svgcdn.com/d/tailwindcss-original.svg" /> |
 |---|:---:|:---:|:---:|:---:|
-|| **Microsoft Teams** | **Notion** | **Git** | **GitHub** |
-| **계정 필요** | O | O | X | O |
-| **설치 필요** | O | X | O | X |
+|| **React** | **PostCSS** | **Papa Parse** | **Tailwind CSS** |
 
 <br>
 
