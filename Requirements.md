@@ -54,6 +54,13 @@
 
 <br>
 
+## 앱 프론트엔드 라이브러리
+
+|| <img height="48" src="https://logo.svgcdn.com/d/react-original.svg" /> |
+|---|:---:|
+|| **React Native** |
+
+<br>
 ## API
 
 || <img height="48" src="https://cdn.brandfetch.io/idR3duQxYl/w/400/h/400/theme/dark/icon.jpeg?c=1bxid64Mup7aczewSAYMX&t=1749527355219" /> | <img height="48" src="https://play-lh.googleusercontent.com/ot5pVBGxYHIiNJr13pRuHo_4wBc7qtBWNBa0UMVtMkqFaqtMic3hvRzI0PZmLTb4NfU" /> |
@@ -66,11 +73,11 @@
 
 ## 테스트
 
-|| <img height="48" src="https://logo.svgcdn.com/l/postman-icon.svg" /> | <img height="48" src="https://sqlitebrowser.org/images/sqlitebrowser.svg" /> | <img height="48" src="https://cdn.prod.website-files.com/6640cd28f51f13175e577c05/6650569ab0a2be1e834a5e86_94adae15-b8bb-50cf-92e8-2307ac1b267f.svg" /> |
-|---|:---:|:---:|:---:|
-|| **Postman** | **DB Browser for SQLite** | **Ngrok** |
-| **계정 필요** | O | X | O |
-| **설치 필요** | O | O | O |
+|| <img height="48" src="https://logo.svgcdn.com/l/postman-icon.svg" /> | <img height="48" src="https://sqlitebrowser.org/images/sqlitebrowser.svg" /> | <img height="48" src="https://cdn.prod.website-files.com/6640cd28f51f13175e577c05/6650569ab0a2be1e834a5e86_94adae15-b8bb-50cf-92e8-2307ac1b267f.svg" /> | <img height="48" src="https://cdn.worldvectorlogo.com/logos/expo-go-app.svg" /> |
+|---|:---:|:---:|:---:|:---:|
+|| **Postman** | **DB Browser for SQLite** | **Ngrok** | **Expo Go** |
+| **계정 필요** | O | X | O | O |
+| **설치 필요** | O | O | O | O |
 
 <br>
 
@@ -98,3 +105,4 @@
 - https://brandpnglogo.com
 - https://lobehub.com/ko/icons
 - https://github.com/tandpfun/skill-icons#readme
+- https://cdn.worldvectorlogo.com/logos/~.svg
