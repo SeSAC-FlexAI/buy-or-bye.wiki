@@ -108,22 +108,4 @@ pip install -r requirements.txt
 ```
 
 
-## 깃 pull시 충돌이 날때
-- 일단 지금까지 컴퓨터에서 작업한 내용 저장(커밋)
-```
-git add .
-```
-```
-git commit
-```
-- 충돌이 난 사항은 FETCH_HEAD라는 브랜치에 저장됩니다.
-```
-git merge FETCH_HEAD
-```
-- 틀린그림 찾기 해서 최신 코드를 적용하면 됩니다.
-```
-git add .
-```
-```
-git commit
-```
+
