@@ -62,6 +62,16 @@
 
 <br>
 
+## 외부 데이터베이스
+
+|| <img height="48" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUXeMQvKV954L_EvlrXRKRjw0DTcKhCFZpmw&s" /> |
+|---|:---:|
+|| **Pinecone** |
+| **계정 필요** | O |
+| **관리자** | <kbd>kbs-kbs</kbd> |
+
+<br>
+
 ## API
 
 || <img height="48" src="https://cdn.brandfetch.io/idR3duQxYl/w/400/h/400/theme/dark/icon.jpeg?c=1bxid64Mup7aczewSAYMX&t=1749527355219" /> | <img height="48" src="https://play-lh.googleusercontent.com/ot5pVBGxYHIiNJr13pRuHo_4wBc7qtBWNBa0UMVtMkqFaqtMic3hvRzI0PZmLTb4NfU" /> |
