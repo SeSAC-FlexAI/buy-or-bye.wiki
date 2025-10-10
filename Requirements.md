@@ -62,6 +62,16 @@
 
 <br>
 
+## 크롤링 자동화
+
+|| <img height="48" src="https://images.apifyusercontent.com/snHfLu01TAx4ETYB8UGzHoI5EmQTbvrMB_Z2hKfwzzo/rs:fill:224:224/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vWnNjTXdGUjVIN2VDdFd0eWgtcHJvZmlsZS1PbjhsSE5lbkJvLWFwaWZ5LXN5bWJvbC1jb2xvcnMtbWFyZ2luLnN2Zy5wbmc.webp" /> |
+|---|:---:|
+|| **Apify** |
+| **계정 필요** | O |
+| **관리자** | <kbd>kbs-kbs</kbd> |
+
+<br>
+
 ## 외부 데이터베이스
 
 || <img height="48" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUXeMQvKV954L_EvlrXRKRjw0DTcKhCFZpmw&s" /> |
