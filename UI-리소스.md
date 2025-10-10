@@ -3,6 +3,7 @@
 |:---:|
 | [flexai_logo.png](https://raw.githubusercontent.com/SeSAC-FlexAI/buy-or-bye/main/img/flexai_logo.png) |
 | 유연하고 참신한 아이디어를 바탕으로 AI 서비스를 제공 |
+| ```1785B2, 0E5E91``` |
 
 ## UI Color
 | Primary | Secondary | Background |
