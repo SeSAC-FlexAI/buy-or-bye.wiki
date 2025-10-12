@@ -1,6 +1,3 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
 원칙 | 핵심 목표 | 우리 앱 적용상태 평가 예시
 -- | -- | --
 공정성 (Fairness) | 모델이 특정 그룹에 대한 편향 없이 공평하게 작동함을 입증 | openai text-embedding-3-small 모델과 pinecone을 활용하여 다양한 사용자 쿼리에 대해 편향 없이 공정한 응답을 목표로 하고 있습니다. 사용자 데이터가 sqlite db에 저장되어 있어, 데이터 다양성과 편향 여부에 대해 정기적인 교차 검증 및 보정이 필요합니다.
@@ -9,10 +6,6 @@
 포용성 (Inclusiveness) | 다양한 사용자가 접근하고 활용할 수 있도록 설계했음을 부각 | 다국어 지원을 포함해 다양한 사용자 환경 대처 중이며, 챗봇 모델과 pinecone 쿼리, 프론트엔드에서 접근성 표준을 고려해 서비스 접근 장벽을 낮추는 작업을 진행하고 있습니다.
 투명성 (Transparency) | 시스템의 작동 방식과 의사 결정 과정을 설명할 수 있음을 제시 | openai 챗봇 결과에 대한 설명 가능성은 SHAP, LIME 기법 대신 프롬프트 설계 및 로그 기록으로 부분 관리하며, 데이터 출처와 모델 버전은 주기적으로 검토 및 문서화되고 있습니다.
 책임 (Accountability) | 문제 발생 시 책임 주체와 대응 프로세스가 마련되어 있음을 확인 | 백엔드 sqlite db 관리 및 openai 챗봇 운영에 대한 내부 책임 구분과 감사 추적 체계를 준비 중이며, 문제 발생 시 대응 절차 문서화와 AI 운영팀 구성 계획도 수립 중입니다.
-
-</body></html><!--EndFragment-->
-</body>
-</html>
 
 ## FE
 https://buyorbye.co.kr, https://buyorbye.netlify.app (테스트)
